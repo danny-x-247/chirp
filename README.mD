@@ -167,7 +167,7 @@ The current version focuses on the core social networking experience:
 
 ## 👨‍💻 Developer
 
-Developed by **DannIEL Samuel**
+Developed by **Daniel Samuel**
 
 Built as an independent social networking web development project.
 
